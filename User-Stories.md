@@ -6,7 +6,7 @@
 
 * Users can create playlists, update playlists (name, description, image, songs, song order), and delete their playlists. Users can see all playlists on the app, whether they created them or not. (Private Playlists??)
 
-*Users playlists are readable via the sidebar on the left, as a list in order of creation (by default)
+* Users playlists are readable via the sidebar on the left, as a list in order of creation (by default)
 
 * Users can follow/like/save other people's playlists, incorporating them into their playlist library
 
