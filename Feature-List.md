@@ -1,5 +1,3 @@
-Spotify-Clone:
-
 # Playlists 
 - Create playlists
 - Edit playlists
