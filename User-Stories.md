@@ -30,7 +30,7 @@
 
 ## Search
 
-* Users can use the search bar to search the platform's database for songs, albums, playlists, and profiles that match their query.
+* Users can use the search bar to search the platform's database for songs, artists, albums, playlists, and profiles that match their query.
 
 ## Continuous Audio Play / Queue
 
