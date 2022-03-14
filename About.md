@@ -1,0 +1,18 @@
+## Christopher Breen
+
+- [LinkedIn](linkedin.com/in/breencf)
+- [Github](github.com/breencf)
+
+## Casey Cochran
+
+- [LinkedIn](https://www.linkedin.com/in/casey-cochran-488420219/)
+- [Github](https://github.com/casey-cochran)
+ 
+## Andrew Cooksey
+
+- [LinkedIn](https://www.linkedin.com/in/andrew-cooksey-78569618a/)
+- [Github](https://github.com/Cooksey99)
+
+## Wilvanson Dutervil
+
+- [Github](https://github.com/Wilvanson)
