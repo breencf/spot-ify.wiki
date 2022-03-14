@@ -1,7 +1,6 @@
 Spotify-Clone:
 
-
-# Playlists (Full CRUD)
+# Playlists 
 - Create playlists
 - Edit playlists
 - View playlists
