@@ -4,23 +4,29 @@
 
 ## Playlists
 
-* Users can create playlists, update playlists (name, description, image, songs, song order), and delete their playlists. Users can see all playlists on the app, whether they created them or not. (Private Playlists??)
+* Users can create playlists, update playlists (name, description, image, songs, song order), and delete their playlists. Users can see all playlists on the app, whether they created them or not
 
 * Users playlists are readable via the sidebar on the left, as a list in order of creation (by default)
 
 * Users can follow/like/save other people's playlists, incorporating them into their playlist library
 
-## Profiles
+* Users can add songs to their playlists and remove songs from their playlists
 
-* Signed up users have a profile with their name, a photo of their choice, and a short bio, which lists all of their playlists.
+## Follows
 
-* Users can update their name, username, password, profile image, and bio.
+* Users can follow other users and unfollow other users
+* Users can see how many follows another user has
 
-* Users can delete their profile image, bio, or delete their profile altogether.
+## Library 
 
-* Users can view their profile, and view the profiles of other users on the platform.
+* Users can add playlists/albums/artists to their library to be saved to their account
+* Users can remove playlists/albums/artists from their library
 
-* Users can follow other users.
+## Likes
+
+* Users can like songs which gets added to a liked songs playlist
+* Users can unlike songs to be removed from liked songs playlist
+
 
 ## Search
 
