@@ -1,7 +1,7 @@
 ## Christopher Breen
 
-- [LinkedIn](linkedin.com/in/breencf)
-- [Github](github.com/breencf)
+- [LinkedIn](https://www.linkedin.com/in/breencf)
+- [Github](https://github.com/breencf)
 
 ## Casey Cochran
 
