@@ -15,4 +15,5 @@
 
 ## Wilvanson Dutervil
 
+- [LinkedIn](https://www.linkedin.com/in/wilvanson-dutervil-509a2b174/)
 - [Github](https://github.com/Wilvanson)
